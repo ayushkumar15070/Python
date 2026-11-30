@@ -3,8 +3,9 @@ import subprocess
 
 print("""
 What operation you want to perform:
-1. Create and Write file
+1. Create and Write file (Python file)
 2. Delete file
+3. Create and Write file (HTML file)
 """)
 
 options = int(input("Enter your option: "))
@@ -48,5 +49,44 @@ if options == 1:
         print("Thanks for working with us")
 elif options == 2:
     os.remove(f"{name}.py")
+
+elif options == 3:
+    if os.path.exists(f"{name}.html"):
+        print("The file already exist: ")
+    else:
+        with open(f"{name}.html", "x") as f:
+            pass
+
+        wanttowritesomethingonthatfile = input("Do you want to write some program in that file (Yes or No): ")
+
+        if wanttowritesomethingonthatfile.lower() == "yes":
+            while True:
+                value = input("").strip()
+                if value == "exit":
+                    break
+                else:
+                    with open(f"{name}.html", "a") as f:
+                        f.write(f"{value}\n")
+        else:
+            print("Than you for working with us")
+
+    wanttoseethecontentofthatfile = input("Want to see the content of that file (Yes or No): ")
+
+    if wanttoseethecontentofthatfile.lower() == "yes":
+        with open(f"{name}.html") as f:
+            print(f.read())
+    else:
+        print("Thank you for working with us")
+
+    wanttorunthatfile = input("Do you want to run that file as well (Yes or No): ")
+
+    if wanttorunthatfile.lower() == "yes":
+        print("This is the output of the file which you have created")
+        subprocess.run(f".\{name}.html", shell = True)
+    else:
+        print("Thanks for working with us")
+
 else:
     print("Something is wrong")
+
+
