@@ -86,6 +86,36 @@ elif options == 3:
     else:
         print("Thanks for working with us")
 
+    wanttocreateacssfile = input("Do you want to create a css file for this one as well (Yes or No): ")
+
+    if wanttocreateacssfile.lower() == "yes":
+        if os.path.exists(f"{name}.css"):
+            print("File already exists")
+        else:
+            with open(f"{name}.css", "x") as f:
+                pass
+
+            wanttowritesomethinginthatcssfile = input("Do you want to write something in that css file as well (Yes or No): ")
+
+            if wanttowritesomethinginthatcssfile.lower() == "yes":
+                while True:
+                    value = input("").strip()
+                    if value == "exit":
+                        break
+                    else:
+                        with open(f"{name}.html", "a") as f:
+                            f.write(f"{value}\n")
+
+            else:
+                print("Thanks for working with us")
+
+            wanttoseethecontentofthatcssfile = input("Do you want to see the content of that file as well (Yes or No): ")
+
+            if wanttowritesomethinginthatcssfile.lower() == "yes":
+                with open(f"{name}.html") as f:
+                    print(f.read())
+            else:
+                print("Thank for working with us")
 else:
     print("Something is wrong")
 
