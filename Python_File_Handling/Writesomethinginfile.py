@@ -127,7 +127,7 @@ elif options == 3:
                 print("Thanks for working with us")
 
             wanttoseethecontentofthatcssfile = input("Do you want to see the content of that file as well (Yes or No): ")
-
+            
             if wanttowritesomethinginthatcssfile.lower() == "yes":
                 with open(f"{name}.html") as f:
                     print(f.read())
