@@ -48,8 +48,22 @@ if options == 1:
     else:
         print("Thanks for working with us")
 elif options == 2:
-    if os.path.exists(f"{name}.py"):
-        os.remove(f"{name}.py")
+    print("""
+        1. Python
+        2. HTML
+    """)
+
+    whatfiletoremove = int(input("What file type you want to remove: "))
+    match whatfiletoremove: 
+        case 1:
+            typeoffile = "py"
+        case 2: 
+            typeoffile = "html"
+        case _:
+            print("Something is wrong")
+
+    if os.path.exists(f"{name}.{typeoffile}"):
+        os.remove(f"{name}.{typeoffile}")
     else:
         print("The file is already deleted or not yet created")
 
