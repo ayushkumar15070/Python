@@ -31,9 +31,7 @@ pyautogui.press('enter')
 i = 0
 
 while i < 100:
-    pyautogui.write("You are here!!!")
+    pyautogui.write("Aur kya haal chaal", interval=0.1)
     pyautogui.press('enter')
     i = i + 1
 
-# pyautogui.write("Hello Anurag this is the modified version of the Python Automation, Thank You")
-# pyautogui.press('enter')
