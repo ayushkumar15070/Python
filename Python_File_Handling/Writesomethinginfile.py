@@ -12,6 +12,7 @@ options = int(input("Enter your option: "))
 
 name = input("Enter your file name: ")
 
+
 if options == 1:
     if os.path.exists(f"{name}.py"):
         print("The file already exist")
@@ -51,6 +52,7 @@ elif options == 2:
     print("""
         1. Python
         2. HTML
+        3. CSS
     """)
 
     whatfiletoremove = int(input("What file type you want to remove: "))
@@ -59,6 +61,8 @@ elif options == 2:
             typeoffile = "py"
         case 2: 
             typeoffile = "html"
+        case 3: 
+            typeoffile = "css"
         case _:
             print("Something is wrong")
 
@@ -71,9 +75,20 @@ elif options == 3:
     if os.path.exists(f"{name}.html"):
         print("The file already exist: ")
     else:
+        content = f"""
+<!DOCTYPE html>
+<html>
+<head>
+<title>{name}</title>
+</head> 
+<body>
+<h1>hello world</h1>
+</body>
+</html>
+"""
         with open(f"{name}.html", "x") as f:
-            pass
-
+            f.write(content)
+        
         wanttowritesomethingonthatfile = input("Do you want to write some program in that file (Yes or No): ")
 
         if wanttowritesomethingonthatfile.lower() == "yes":
@@ -122,17 +137,17 @@ elif options == 3:
                     else:
                         with open(f"{name}.css", "a") as f:
                             f.write(f"{value}\n")
-
             else:
                 print("Thanks for working with us")
 
             wanttoseethecontentofthatcssfile = input("Do you want to see the content of that file as well (Yes or No): ")
             
-            if wanttowritesomethinginthatcssfile.lower() == "yes":
+            if wanttoseethecontentofthatcssfile.lower() == "yes":
                 with open(f"{name}.html") as f:
                     print(f.read())
             else:
                 print("Thanks for working with us")
+        
 else:
     print("Something is wrong")
 
