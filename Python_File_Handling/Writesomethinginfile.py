@@ -54,7 +54,7 @@ elif options == 2:
         2. HTML
         3. CSS
     """)
-
+                                                                            
     whatfiletoremove = int(input("What file type you want to remove: "))
     match whatfiletoremove: 
         case 1:

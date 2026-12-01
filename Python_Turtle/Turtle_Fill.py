@@ -72,7 +72,7 @@ t.forward(105)
 t.left(90)
 t.penup()
 t.forward(2)
-t.right(90)
+t.right(90)                 
 t.color("blue")
 # t.begin_fill()
 
