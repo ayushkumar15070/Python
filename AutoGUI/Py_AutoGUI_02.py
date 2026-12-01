@@ -12,8 +12,6 @@ pyautogui.press('enter')
 #     t = pyautogui.position()
 #     print(t)
 
-# 1554, 153
-
 pyautogui.moveTo(1554, 153, duration=2)
 pyautogui.click(1554, 153, clicks=1, button="left")
 
@@ -31,7 +29,7 @@ pyautogui.press('enter')
 i = 0
 
 while i < 100:
-    pyautogui.write("Aur kya haal chaal", interval=0.1)
+    pyautogui.write("Aur kya haal chaal")
     pyautogui.press('enter')
     i = i + 1
 
