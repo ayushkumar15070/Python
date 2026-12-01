@@ -48,7 +48,10 @@ if options == 1:
     else:
         print("Thanks for working with us")
 elif options == 2:
-    os.remove(f"{name}.py")
+    if os.path.exists(f"{name}.py"):
+        os.remove(f"{name}.py")
+    else:
+        print("The file is already deleted or not yet created")
 
 elif options == 3:
     if os.path.exists(f"{name}.html"):
@@ -103,7 +106,7 @@ elif options == 3:
                     if value == "exit":
                         break
                     else:
-                        with open(f"{name}.html", "a") as f:
+                        with open(f"{name}.css", "a") as f:
                             f.write(f"{value}\n")
 
             else:
@@ -115,7 +118,7 @@ elif options == 3:
                 with open(f"{name}.html") as f:
                     print(f.read())
             else:
-                print("Thank for working with us")
+                print("Thanks for working with us")
 else:
     print("Something is wrong")
 
