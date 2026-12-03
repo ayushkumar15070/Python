@@ -23,13 +23,16 @@ while i < 4:
     pyautogui.press('tab')    
     i = i + 1                
 
-pyautogui.write("Pandit Ji")
+pyautogui.write("Ayush Kumar Pandey")
 pyautogui.press('enter')
 
-i = 0
+# i = 0
 
-while i < 100:
-    pyautogui.write("Aur kya haal chaal")
-    pyautogui.press('enter')
-    i = i + 1
+# while i < 11:
+#     pyautogui.write("Bhai apne class ki attendance wali jo list aati hai usko bhejo")
+#     pyautogui.press('enter')
+#     i = i + 1
+
+pyautogui.write("Chup hoja bsdk")
+pyautogui.press('enter')
 

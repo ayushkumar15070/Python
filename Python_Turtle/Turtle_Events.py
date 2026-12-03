@@ -1,4 +1,6 @@
 import turtle
+import pyautogui
+import time
 
 t = turtle.Turtle()
 
@@ -20,10 +22,6 @@ def moveback():
 screen.onkey(moveforward, "Up")
 screen.onkey(moveleft, "Left")
 screen.onkey(moveright, "Right")
-screen.onkey(moveback, "Down")
 screen.listen()
-
-
-
 
 turtle.done()
