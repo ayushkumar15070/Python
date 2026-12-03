@@ -18,3 +18,7 @@ finalarr3 = np.sum([arr3, arr4], axis = 1)
 print(finalarr3)
 
 
+arr5 = np.array([1, 2, 3])
+finalarr4 = np.cumsum(arr5)
+print(arr4)
+
