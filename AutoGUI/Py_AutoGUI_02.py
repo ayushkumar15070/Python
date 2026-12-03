@@ -12,10 +12,10 @@ pyautogui.press('enter')
 #     t = pyautogui.position()
 #     print(t)
 
-pyautogui.moveTo(1554, 153, duration=2)
+pyautogui.moveTo(1554, 153, duration=5)
 pyautogui.click(1554, 153, clicks=1, button="left")
 
-time.sleep(7)
+time.sleep(10)
 i = 0
 
 
@@ -28,11 +28,11 @@ pyautogui.press('enter')
 
 # i = 0
 
-# while i < 11:
-#     pyautogui.write("Bhai apne class ki attendance wali jo list aati hai usko bhejo")
-#     pyautogui.press('enter')
-#     i = i + 1
+while i < 11:
+    pyautogui.write("Hello how are you?", interval=0.1)
+    pyautogui.press('enter')
+    i = i + 1
 
-pyautogui.write("Chup hoja bsdk")
-pyautogui.press('enter')
+# pyautogui.write("Chup hoja bsdk")
+# pyautogui.press('enter')
 
