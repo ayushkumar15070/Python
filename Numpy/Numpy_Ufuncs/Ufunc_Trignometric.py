@@ -26,3 +26,18 @@ finalarr3 = np.rad2deg(arr4)
 print(finalarr3)
 
 
+y = np.arcsin(1.0)
+print(y)
+
+
+arr5 = np.array([1, -1, 0.1])
+
+finalarr5 = np.arcsin(arr5)
+print(finalarr5)
+
+
+base = 3
+perp = 4
+
+hypo = np.hypot(base, perp)
+print(hypo)
