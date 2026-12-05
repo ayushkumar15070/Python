@@ -23,3 +23,17 @@ arr6 = np.array([2, 3, 5, 6])
 finalarr4 = np.intersect1d(arr5, arr6, assume_unique=True)
 
 print(finalarr4)
+
+arr7 = np.array([1, 2, 3, 4, 5])
+arr8 = np.array([1, 2, 3, 4])
+
+finalarr5 = np.setdiff1d(arr7, arr8, assume_unique=True)
+print(finalarr5)
+
+
+arr9 = np.array([1, 2, 3, 4])
+arr10 = np.array([3, 4, 52, 1])
+
+finalarr6 = np.setxor1d(arr9, arr10, assume_unique=True)
+
+print(finalarr6)
