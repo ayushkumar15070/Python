@@ -16,12 +16,13 @@ def moveright():
     t.right(90)
 
 def moveback():
-    t.backward(50)
+    t.back(50)
 
 
 screen.onkey(moveforward, "Up")
 screen.onkey(moveleft, "Left")
 screen.onkey(moveright, "Right")
+screen.onkey(moveback, "Down")
 screen.listen()
 
 turtle.done()
