@@ -23,6 +23,17 @@ screen.onkey(moveforward, "Up")
 screen.onkey(moveleft, "Left")
 screen.onkey(moveright, "Right")
 screen.onkey(moveback, "Down")
+
+screen.onclick(t.goto)
+
+
+def draw_dot(x, y):
+  t.penup()
+  t.goto(x, y)
+  t.dot(20, "red")
+
+screen.onclick(draw_dot)
+
 screen.listen()
 
 turtle.done()
