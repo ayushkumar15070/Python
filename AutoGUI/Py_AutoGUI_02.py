@@ -23,7 +23,7 @@ while i < 4:
     pyautogui.press('tab')    
     i = i + 1                
 
-pyautogui.write("Ayush Kumar Pandey")
+pyautogui.write("Mummy")
 pyautogui.press('enter')
 
 # i = 0
@@ -32,7 +32,3 @@ while i < 11:
     pyautogui.write("Hello how are you?", interval=0.1)
     pyautogui.press('enter')
     i = i + 1
-
-# pyautogui.write("Chup hoja bsdk")
-# pyautogui.press('enter')
-
